@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Country & State Info</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input { padding: 6px; margin: 5px; width: 250px; }
+    button { padding: 8px 15px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<h2>Add Country & State Details</h2>
+
+<form action="/add-country" method="POST">
+  
+  <h3>Country Details</h3>
+  <input type="text" name="countryName" placeholder="Country Name" required><br>
+  <input type="text" name="countryFlag" placeholder="Country Flag Image URL" required><br>
+  <input type="number" name="countryPopulation" placeholder="Country Population" required><br>
+  <input type="text" name="religion" placeholder="Main Religion" required><br>
+  <input type="text" name="speciality" placeholder="Country Speciality" required><br>
+
+  <h3>State Details</h3>
+  <input type="text" name="stateName" placeholder="State Name" required><br>
+  <input type="text" name="stateFlag" placeholder="State Flag Image URL" required><br>
+  <input type="number" name="statePopulation" placeholder="State Population" required><br><br>
+
+  <button type="submit">Add Details</button>
+</form>
+
+</body>
+</html>
